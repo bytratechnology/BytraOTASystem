@@ -1,0 +1,126 @@
+.activity-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.filter-chip {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.filter-chip:hover {
+  color: var(--text);
+  border-color: var(--border-light);
+}
+
+.filter-chip.active {
+  background: rgba(20, 184, 166, 0.12);
+  border-color: rgba(20, 184, 166, 0.35);
+  color: var(--text);
+}
+
+.activity-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.activity-item {
+  display: grid;
+  grid-template-columns: 3px 1fr;
+  gap: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-marker {
+  background: var(--muted);
+}
+
+.activity-item.act-upload .activity-marker {
+  background: #22c55e;
+}
+.activity-item.act-update .activity-marker {
+  background: #3b82f6;
+}
+.activity-item.act-soft_delete .activity-marker {
+  background: #eab308;
+}
+.activity-item.act-restore .activity-marker {
+  background: #14b8a6;
+}
+.activity-item.act-permanent_delete .activity-marker {
+  background: #ef4444;
+}
+.activity-item.act-device_create .activity-marker {
+  background: #8b5cf6;
+}
+.activity-item.act-device_update .activity-marker {
+  background: #6366f1;
+}
+.activity-item.act-device_delete .activity-marker {
+  background: #f97316;
+}
+
+.activity-body {
+  padding: 1rem 1.15rem;
+}
+
+.activity-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.activity-top strong {
+  font-size: 0.92rem;
+}
+
+.activity-top time {
+  font-size: 0.75rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.activity-detail {
+  margin: 0 0 0.25rem;
+  font-size: 0.85rem;
+}
+
+.activity-detail .tag {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  background: var(--bg-elevated);
+  border-radius: 4px;
+  font-size: 0.78rem;
+  margin-right: 0.25rem;
+}
+
+.activity-detail .tag.version {
+  color: var(--purple);
+}
+
+.activity-user {
+  font-size: 0.78rem;
+}
